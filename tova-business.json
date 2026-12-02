@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-02T22:01:14.261Z",
+  "slug": "order-qjumper",
+  "name": "RE Burger Hornby",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Takeaways",
+    "niche": "takeaways",
+    "group": "Food & hospitality"
+  },
+  "contact": {
+    "phone": "+64273287499",
+    "address": "The Hub Hornby Shop 101-4/418 Main S Rd, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/107923901471912"
+  },
+  "about": {
+    "overview": "QJumper Ordering"
+  },
+  "before": {
+    "url": "https://order.qjumper.co.nz/#/reburger/hornby",
+    "domain": "order.qjumper.co.nz",
+    "finalUrl": "https://order.qjumper.co.nz/",
+    "title": "QJumper Ordering",
+    "pages": 1,
+    "score": 48,
+    "assessedAt": "2026-12-02T09:16:39.938Z",
+    "issues": [
+      {
+        "id": "no-viewport",
+        "title": "Not mobile-friendly",
+        "evidence": "The page has no responsive viewport tag, so phones show a shrunken desktop layout."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/re-burger-hornby/",
+    "repoUrl": "https://github.com/tova-studio/re-burger-hornby",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-02T22:01:14.261Z"
+  }
+}
